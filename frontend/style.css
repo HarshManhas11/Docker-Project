@@ -1,0 +1,17 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background: #f7f9fc;
+    color: #333;
+}
+h1 {
+    color: #005f99;
+}
+.post {
+    border: 1px solid #ddd;
+    padding: 10px;
+    margin: 10px auto;
+    width: 60%;
+    background: #fff;
+    box-shadow: 2px 2px 8px rgba(0,0,0,0.1);
+}
